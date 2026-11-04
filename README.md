@@ -10,7 +10,7 @@ understand a lot, and keep your own data. No subscription or hosted backend.
 ![Sprout tracking and reports demo](docs/sprout-demo.gif)
 
 [![Build Sprout](https://github.com/bee-san/sprout/actions/workflows/build.yml/badge.svg)](https://github.com/bee-san/sprout/actions/workflows/build.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-355e49)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-355e49)](LICENSE) [![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
 
 ## What grows here
 
